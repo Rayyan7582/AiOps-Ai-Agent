@@ -1,0 +1,21 @@
+text,label
+WARNING: CPU usage above 90% for service api-gateway,cpu_issue
+WARNING: CPU saturation detected on node worker-3,cpu_issue
+ERROR: Request queue growing due to high CPU utilization,cpu_issue
+INFO: Service started successfully,normal
+INFO: Health check passed,normal
+INFO: Processed request successfully,normal
+WARNING: Memory usage above 85% for service payments,memory_issue
+ERROR: OutOfMemoryError in service recommender,memory_issue
+WARNING: Memory pressure detected; potential leak suspected,memory_issue
+ERROR: Database connection timeout to primary,db_issue
+ERROR: Deadlock detected in database transactions,db_issue
+WARNING: DB query latency high; connection pool exhausted,db_issue
+ERROR: Network packet loss detected between services,network_issue
+WARNING: DNS resolution failure for dependency service,network_issue
+ERROR: TLS handshake timeout to upstream endpoint,network_issue
+ERROR: DB connection pool exhausted and requests failing,db_issue
+WARNING: CPU throttling observed after deployment,cpu_issue
+WARNING: Memory leak suspected due to rising RSS,memory_issue
+ERROR: Upstream timeout causing retries and high latency,network_issue
+INFO: Deployment completed without errors,normal
